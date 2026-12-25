@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.decortrain",
   "repo": "NDesumeur/neodex-plugin-decor-train",
-  "version": "1.0.0",
-  "sha256": "8f2448ee813febe430bfc361ccc916954563bd696896d6667077e5aee504792b",
-  "approvedAt": "2026-11-22T19:05:25.709Z",
+  "version": "1.1.0",
+  "sha256": "77fd5ff36ebcf12f7010e1397a0b17bf6ae722e45b88b3b107483c3d9fca9a4c",
+  "approvedAt": "2026-12-25T02:28:42.194Z",
   "neobase": ">=4.1.0",
-  "signature": "NGEYZvRpD4RSIp+jZfvNjXNNpQkyKAEkIi61QdhwXlIsvXXyVBmh8/m1vfVq/VGQExZnAC180KfzQwAiuhdfCw=="
+  "signature": "hiB2eL3KGkkhPBL14nZBblB5ldS5ZF4VmV1/xdibXzzdP4u/M95Xm29RHC3XaVrARG/63HZg5DNSyzqSYMFbDA=="
 }
